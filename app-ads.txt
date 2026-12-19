@@ -1,2 +1,1 @@
-# Replace this line with the exact line AdMob shows under Apps → app-ads.txt, e.g.:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-9434183305941947, DIRECT, f08c47fec0942fa0
